@@ -36,7 +36,7 @@ if (isset($_SESSION['username'])) {
             <div class="card-body">
               <div class="text-center mb-3">
                 <i class="bi bi-person-circle h1 display-4"></i>
-                <p>JDM Daily Journal</p>
+                <p>Welcome to JDM Daily Journal</p>
                 <hr />
               </div>
               <form action="" method="post" id="loginForm">
@@ -102,7 +102,7 @@ if (isset($_SESSION['username'])) {
         $row = $hasil->fetch_array(MYSQLI_ASSOC);
         //jika lolos semua validasi
         //check apakah ada baris hasil data user yang cocok
-        				if (!empty($row)) { 
+        if (!empty($row)) { 
             //jika data ada (berhasil), alihkan ke halaman admin
             $_SESSION['username'] = $username; //simpan variable username dalam session
             header("location:admin.php");
